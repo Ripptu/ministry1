@@ -40,7 +40,7 @@ export default function LegalModals({ activeModal, onClose }: Props) {
             <div className="space-y-4">
               <h4 className="text-base font-semibold text-[#1f2a1d]">Herausgeber &amp; Verantwortlicher</h4>
               <p>
-                <strong>LinkFlow Ministry e.V.</strong><br />
+                <strong>Royal Ministry e.V.</strong><br />
                 Gemeinnützig anerkannter Trägerverein<br />
                 Kirchstraße 14<br />
                 53111 Bonn, Deutschland
@@ -68,7 +68,7 @@ export default function LegalModals({ activeModal, onClose }: Props) {
               <h4 className="text-base font-semibold text-[#1f2a1d]">Kontakt</h4>
               <p>
                 Telefon: +49 (0) 228 948123<br />
-                E-Mail: office@linkflow-ministry.org
+                E-Mail: office@royal-ministry.org
               </p>
 
               <h4 className="text-base font-semibold text-[#1f2a1d]">Online-Streitbeilegung</h4>
@@ -85,9 +85,9 @@ export default function LegalModals({ activeModal, onClose }: Props) {
 
               <h4 className="text-base font-semibold text-[#1f2a1d]">2. Verantwortliche Stelle im Sinne der DSGVO</h4>
               <p>
-                LinkFlow Ministry e.V.<br />
+                Royal Ministry e.V.<br />
                 Datenschutzbeauftragter: Br. Christian Becker<br />
-                E-Mail: datenschutz@linkflow-ministry.org
+                E-Mail: datenschutz@royal-ministry.org
               </p>
 
               <h4 className="text-base font-semibold text-[#1f2a1d]">3. Datenerfassung auf dieser Website</h4>
@@ -105,7 +105,7 @@ export default function LegalModals({ activeModal, onClose }: Props) {
 
               <h4 className="text-base font-semibold text-[#1f2a1d]">5. Ihre Rechte (Auskunft, Löschung, Widerruf)</h4>
               <p>
-                Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit das Recht auf unentgeltliche Auskunft über Ihre gespeicherten personenbezogenen Daten, deren Herkunft und Empfänger und den Zweck der Datenverarbeitung und ggf. ein Recht auf Berichtigung, Sperrung oder Löschung dieser Daten. Wenden Sie sich hierzu an uns unter office@linkflow-ministry.org.
+                Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit das Recht auf unentgeltliche Auskunft über Ihre gespeicherten personenbezogenen Daten, deren Herkunft und Empfänger und den Zweck der Datenverarbeitung und ggf. ein Recht auf Berichtigung, Sperrung oder Löschung dieser Daten. Wenden Sie sich hierzu an uns unter office@royal-ministry.org.
               </p>
             </div>
           )}

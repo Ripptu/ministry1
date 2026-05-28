@@ -184,7 +184,7 @@ export default function ContactSection() {
                       <MapPin className="w-4 h-4" />
                     </div>
                     <div>
-                      <h5 className="text-xs font-bold text-[#1f2a1d]">LinkFlow Ministry Haus</h5>
+                      <h5 className="text-xs font-bold text-[#1f2a1d]">Royal Ministry Haus</h5>
                       <p className="text-xs text-[#4b5b47]">Kirchstraße 14</p>
                       <p className="text-xs text-[#4b5b47]">53111 Bonn, Deutschland</p>
                     </div>
@@ -196,7 +196,7 @@ export default function ContactSection() {
                     </div>
                     <div>
                       <h5 className="text-xs font-bold text-[#1f2a1d]">Schreiben Sie uns direkt</h5>
-                      <p className="text-xs text-[#336443] hover:underline cursor-pointer font-medium">office@linkflow-ministry.org</p>
+                      <p className="text-xs text-[#336443] hover:underline cursor-pointer font-medium">office@royal-ministry.org</p>
                     </div>
                   </div>
 

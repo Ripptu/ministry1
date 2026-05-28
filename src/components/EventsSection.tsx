@@ -159,7 +159,7 @@ export default function EventsSection() {
               Gemeinsam wachsen &amp; unterstützen
             </h2>
             <p className="text-[#4b5b47] text-sm sm:text-base leading-relaxed">
-              Als gemeinnützige Ministry ist LinkFlow vollständig beitrags- und spendenfinanziert. Jede Beteiligung hilft uns, Inhalte werbefrei zu streamen, Hilfsleistungen auszubauen und neue Räume zu schaffen.
+              Als gemeinnützige Ministry ist Royal Ministry vollständig beitrags- und spendenfinanziert. Jede Beteiligung hilft uns, Inhalte werbefrei zu streamen, Hilfsleistungen auszubauen und neue Räume zu schaffen.
             </p>
           </div>
 

@@ -1,6 +1,6 @@
 {
-  "name": "LinkFlow Ministry",
-  "description": "Ein moderner, ansprechender Webauftritt für die LinkFlow Ministry mit inspirierenden Video-Schleifen, Predigten, Gemeinschaftskalendern und Spenden-Modulen.",
+  "name": "Royal Ministry",
+  "description": "Ein moderner, ansprechender Webauftritt für die Royal Ministry mit inspirierenden Video-Schleifen, Predigten, Gemeinschaftskalendern und Spenden-Modulen.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

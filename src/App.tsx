@@ -57,7 +57,7 @@ function App() {
         >
           <div className="flex items-center gap-2">
             <span className="text-xl sm:text-2xl font-semibold tracking-tight text-white">
-              LinkFlow<span className="text-[#85AB8B] font-light">Ministry</span>
+              Royal<span className="text-[#85AB8B] font-light">Ministry</span>
             </span>
           </div>
 
@@ -263,7 +263,7 @@ function App() {
             <div className="md:col-span-6 space-y-4">
               <div className="flex items-center gap-2">
                 <span className="text-lg font-semibold tracking-tight text-white">
-                  LinkFlow<span className="text-[#85AB8B] font-light">Ministry</span>
+                  Royal<span className="text-[#85AB8B] font-light">Ministry</span>
                 </span>
               </div>
               <p className="text-xs sm:text-sm text-white/50 max-w-md leading-relaxed">
@@ -303,7 +303,7 @@ function App() {
           {/* Legal / Copyright Bottom Row */}
           <div className="flex flex-col sm:flex-row items-center justify-between gap-6 text-[11px] text-white/40">
             <div>
-              &copy; 2026 LinkFlow Ministry e.V. Alle Rechte vorbehalten.
+              &copy; 2026 Royal Ministry e.V. Alle Rechte vorbehalten.
             </div>
 
             <div className="flex items-center gap-4 font-mono">
