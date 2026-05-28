@@ -50,14 +50,10 @@ function App() {
       <section id="hero-section" className="relative w-full min-h-screen sm:h-screen overflow-hidden">
         <BoomerangVideoBg src={BG_VIDEO} className="absolute inset-0 w-full h-full" />
         
-        {/* Sticky Header with Backdrop Blur and Scroll transition */}
+        {/* Sticky Header with Scroll transition (Transparent background, no border, floating Dynamic Island element only) */}
         <nav
           id="navbar"
-          className={`fixed top-0 left-0 right-0 z-40 flex items-center justify-between px-4 sm:px-6 md:px-10 py-4 sm:py-5 transition-all duration-300 ${
-            isScrolled
-              ? 'bg-[#121418]/90 backdrop-blur-[10px] border-b border-white/10 py-3 sm:py-4 shadow-xl'
-              : 'bg-transparent'
-          }`}
+          className={`fixed top-0 left-0 right-0 z-40 flex items-center justify-between px-4 sm:px-6 md:px-10 py-4 sm:py-5 transition-all duration-300 bg-transparent`}
         >
           <div className="flex items-center gap-2">
             <span className="text-xl sm:text-2xl font-semibold tracking-tight text-white">
